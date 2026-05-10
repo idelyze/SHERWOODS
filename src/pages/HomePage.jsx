@@ -16,19 +16,36 @@ function Hero({ setPage }) {
 
   return (
     <section style={{ position: 'relative', height: '100vh', minHeight: 560, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-      <div style={{ position: 'absolute', inset: 0, backgroundImage: `url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=90')`, backgroundSize: 'cover', backgroundPosition: 'center', transform: 'scale(1.06)' }} />
-      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(160deg,rgba(6,9,6,.72) 0%,rgba(6,9,6,.3) 45%,rgba(6,9,6,.78) 100%)' }} />
-      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 60% 40%,transparent 35%,rgba(6,9,6,.72) 100%)' }} />
+      <div style={{ position: 'absolute', inset: 0, backgroundImage: `url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=90')`, backgroundSize: 'cover', backgroundPosition: 'center', transform: 'scale(1.06)', filter: 'brightness(0.42)' }} />
+      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(160deg,rgba(6,9,6,.88) 0%,rgba(6,9,6,.62) 45%,rgba(6,9,6,.92) 100%)' }} />
+      <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 60% 40%,rgba(0,0,0,0.08) 15%,rgba(6,9,6,.82) 100%)' }} />
 
       <div style={{ position: 'relative', textAlign: 'center', padding: '0 clamp(1rem,6vw,5rem)' }}>
         <div style={{ ...fade(0.3), width: 55, height: 1, background: GOLD, margin: '0 auto 1.4rem' }} />
-        <div style={{ ...fade(0.5), fontSize: '0.65rem', letterSpacing: '0.42em', color: 'rgba(201,168,76,0.8)', textTransform: 'uppercase', marginBottom: '0.9rem' }}>
+        <div style={{ 
+          ...fade(0.5), 
+          fontSize: '0.65rem', 
+          letterSpacing: '0.42em', 
+          color: 'rgba(201,168,76,0.95)', 
+          textTransform: 'uppercase', 
+          marginBottom: '0.9rem',
+          textShadow: '0 2px 12px rgba(0,0,0,0.45)',
+        }}>
           Multi Cuisine Restaurant &amp; Bar · Bhopal
         </div>
         <h1 style={{ ...fade(0.7), fontFamily: "'Cormorant Garamond',serif", fontSize: 'clamp(3.8rem,10vw,8.5rem)', fontWeight: 700, color: CREAM, lineHeight: 0.92, letterSpacing: '0.02em', margin: '0 0 1.4rem' }}>
           Sherwoo<span style={{ color: GOLD }}>ds</span>
         </h1>
-        <p style={{ ...fade(0.9), fontSize: 'clamp(.85rem,1.8vw,1.1rem)', color: 'rgba(240,235,224,0.72)', fontWeight: 300, letterSpacing: '0.06em', maxWidth: 420, margin: '0 auto 2.6rem' }}>
+        <p style={{ 
+          ...fade(0.9), 
+          fontSize: 'clamp(.85rem,1.8vw,1.1rem)', 
+          color: 'rgba(240,235,224,0.9)', 
+          fontWeight: 300, 
+          letterSpacing: '0.06em', 
+          maxWidth: 420, 
+          margin: '0 auto 2.6rem',
+          textShadow: '0 2px 14px rgba(0,0,0,0.45)',
+        }}>
           Where Great Food Meets Great Atmosphere
         </p>
         <div style={{ ...fade(1.1), display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
